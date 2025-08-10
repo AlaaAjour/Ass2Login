@@ -1,0 +1,19 @@
+/* ستايل لجميع الواجهات */
+.root {
+    -fx-background-color: darkgray;
+    -fx-padding: 70px;
+    -fx-spacing: 15px;
+}
+.button{
+    
+    -fx-background-color:rgb(24, 117, 117);
+    -fx-text-fill:white;
+    -fx-font-size:10pt;
+    -fx-border-radius: 5px;
+    -fx-background-radius:7px;
+   -fx-padding:5px 10px;
+   
+    
+}
+
+
